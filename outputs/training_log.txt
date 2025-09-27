@@ -1,0 +1,49 @@
+=== Training Sklearn ===
+accuracy                         0.9071       549
+   macro avg     0.9082    0.9067    0.9070       549
+weighted avg     0.9079    0.9071    0.9070       549
+
+Accuracy: 0.907103825136612
+Macro F1: 0.9069544093554036
+Macro Precision: 0.9082404989073077
+Macro Recall: 0.9066905615292713
+✅ Saved model & vectorizer into outputs/
+
+=== Training PhoBERT ===
+Model: vinai/phobert-base
+Batch size: 32, Max epochs: 8, LR: 2e-05, Weight decay: 0.01
+Checkpoint path: outputs/best_phobert.pt
+
+[VAL] epoch=1 loss=0.5014 acc=0.9234 f1=0.9233 prec=0.9232 rec=0.9235
+✔ Saved best checkpoint to outputs/best_phobert.pt
+[VAL] epoch=2 loss=0.2158 acc=0.9270 f1=0.9266 prec=0.9307 rec=0.9256
+✔ Saved best checkpoint to outputs/best_phobert.pt
+[VAL] epoch=3 loss=0.1383 acc=0.9380 f1=0.9379 prec=0.9378 rec=0.9381
+✔ Saved best checkpoint to outputs/best_phobert.pt
+[VAL] epoch=4 loss=0.0890 acc=0.9398 f1=0.9397 prec=0.9397 rec=0.9398
+✔ Saved best checkpoint to outputs/best_phobert.pt
+[VAL] epoch=5 loss=0.0540 acc=0.9325 f1=0.9323 prec=0.9330 rec=0.9320
+[VAL] epoch=6 loss=0.0360 acc=0.9380 f1=0.9378 prec=0.9393 rec=0.9372
+[VAL] epoch=7 loss=0.0198 acc=0.9398 f1=0.9397 prec=0.9403 rec=0.9393
+⏹ Early stopping.
+[TEST] acc=0.9399 f1=0.9399 prec=0.9401 rec=0.9397
+=== Training BiLSTMWithAttention ===
+Model: vinai/phobert-base, hidden_dim=256, num_layers=2, dropout=0.3
+Batch size: 64, Max epochs: 10, LR: 0.0003, Weight decay: 0.01, Warmup ratio: 0.1
+Checkpoint path: outputs/best_bilstm.pt
+
+=== Training BiLSTMWithAttention ===
+Model: vinai/phobert-base, hidden_dim=256, num_layers=2, dropout=0.3
+Batch size: 64, Max epochs: 10, LR: 0.0003, Weight decay: 0.01, Warmup ratio: 0.1
+Checkpoint path: outputs/best_bilstm.pt
+
+[VAL] epoch=1 loss=0.6355 acc=0.7993 f1=0.7990 prec=0.8044 rec=0.8013
+✔ Saved best checkpoint to outputs/best_bilstm.pt
+[VAL] epoch=2 loss=0.2815 acc=0.9088 f1=0.9081 prec=0.9148 rec=0.9069
+✔ Saved best checkpoint to outputs/best_bilstm.pt
+[VAL] epoch=3 loss=0.1633 acc=0.8978 f1=0.8974 prec=0.8996 rec=0.8967
+[VAL] epoch=4 loss=0.1008 acc=0.8850 f1=0.8843 prec=0.8890 rec=0.8834
+[VAL] epoch=5 loss=0.0617 acc=0.8814 f1=0.8809 prec=0.8833 rec=0.8802
+⏹ Early stopping.
+[TEST] acc=0.9016 f1=0.9012 prec=0.9064 rec=0.9008
+✔ Saved final model to outputs/final_bilstm.pt

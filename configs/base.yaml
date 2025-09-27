@@ -1,0 +1,36 @@
+﻿seed: 42
+data:
+  input_path: C:/Users/ADMIN/Desktop/CS 403/Đồ án nhóm/data/complaints.csv
+  save_dir: C:/Users/ADMIN/Desktop/CS 403/Đồ án nhóm/data
+  label_col: label
+  text_col: review_tokenize
+  test_size: 0.1
+  val_size: 0.1
+  stratify: true
+
+preprocessing:
+  lowercase: true
+  normalize_unicode: true
+  strip_html: true
+  collapse_whitespace: true
+  expand_abbrev: true
+  normalize_emojis: true
+  keep_punct: true
+  vi_tokenize: true
+
+model:
+  name: vinai/phobert-base
+  max_length: 256
+  dropout: 0.3
+
+training:
+  batch_size: 32
+  num_workers: 2
+  max_epochs: 8
+  lr: 2e-5
+  weight_decay: 0.01
+  early_stop_patience: 3
+
+logging:
+  output_dir: outputs
+

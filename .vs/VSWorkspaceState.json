@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\scripts",
+    "\\src",
+    "\\src\\models",
+    "\\src\\preprocessing",
+    "\\src\\utils"
+  ],
+  "SelectedNode": "\\scripts\\train_phobert.py",
+  "PreviewInSolutionExplorer": false
+}
